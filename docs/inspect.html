@@ -1,0 +1,12 @@
+<!doctype html><html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="theme-color" content="#f6f5f1"><title>材质观察器 — 形录 Form Index</title><link rel="icon" href="assets/mark.svg"><link rel="stylesheet" href="site.css"><link rel="stylesheet" href="exhibit.css"><script defer src="inspect.js"></script></head><body>
+<header class="site-header shell"><a class="wordmark" href="index.html" aria-label="形录展厅首页"><img src="assets/mark.svg" width="33" height="34" alt=""><b>形录</b><span>Form Index</span></a><nav class="site-nav" aria-label="主导航"><a href="index.html">展厅首页</a><a href="index.html#exhibits">展项索引</a></nav></header>
+<main class="shell inspect-main">
+<nav class="case-path" aria-label="面包屑"><a href="index.html">展厅</a><span>/</span><a href="fold.html">折面</a><span>/</span><span aria-current="page">材质观察器</span></nav>
+<div class="inspect-heading"><h1>材质观察器</h1><span lang="en">Material Viewer</span></div>
+<div class="inspect-layout"><div class="inspect-visual"><div id="viewport" class="inspect-window"><img id="crop-image" src="assets/fold.webp" width="1448" height="1086" alt="朱红漆面与拉丝铝交叠的概念雕塑"><i class="reticle" aria-hidden="true"></i></div><div class="image-readout"><span>折面 / Fold Study</span><output id="zoom-text" for="zoom">1.0×</output></div></div>
+<aside class="inspect-panel" aria-label="取景设置"><h2>选择取景</h2><div class="view-list" role="group" aria-label="选择取景">
+<button data-view="all" aria-pressed="true">全景</button><button data-view="lacquer" aria-pressed="false">漆面反光</button><button data-view="grain" aria-pressed="false">银色拉丝</button><button data-view="seam" aria-pressed="false">底座接缝</button></div>
+<p class="view-description" id="view-note" aria-live="polite">沿着红色折带，可以看见漆面在转角处连续翻向银色背面。</p>
+<label class="zoom-label" for="zoom">放大倍率</label><input id="zoom" type="range" min="1" max="3.5" step="0.1" value="1"><div class="range-label" aria-hidden="true"><span>1×</span><span>3.5×</span></div>
+<p class="mini-label">取景位置</p><div class="locator" aria-hidden="true"><img src="assets/fold.webp" alt=""><i id="locator-dot"></i></div>
+</aside></div></main><footer class="site-footer shell"><span>形录 <i>Form Index</i></span><a href="index.html#exhibits">返回展项索引</a></footer></body></html>

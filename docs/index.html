@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="zh-CN">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="theme-color" content="#f6f5f1"><title>形录 Form Index — brand-site 交互设计展</title><link rel="icon" href="assets/mark.svg"><link rel="stylesheet" href="site.css"><script src="home.js" defer></script></head>
+<body class="hall" id="top">
+<header class="site-header shell"><a class="wordmark" href="index.html" aria-label="形录展厅首页"><img src="assets/mark.svg" width="33" height="34" alt=""><b>形录</b><span>Form Index</span></a><nav class="site-nav" aria-label="主导航"><a href="index.html" aria-current="page">展厅首页</a><a href="#exhibits">展项索引</a></nav></header>
+<main class="shell">
+<section class="cover" aria-labelledby="cover-title">
+  <div class="cover-type"><div class="cover-heading"><h1 id="cover-title"><span>交互</span><span>设计展</span></h1><span class="cover-en" lang="en">In Interaction</span></div>
+  <div class="cover-note"><p><strong>brand-site</strong> 是网站设计与开发技能。<br>看原创视觉，试交互动效，<br class="desktop-break">亲手体验完整作品。</p><a class="hall-button" href="#exhibits">浏览展项</a></div></div>
+  <div class="cover-gallery" aria-label="展项轮播">
+    <div class="exhibit-viewport">
+      <a class="slide is-current" href="fold.html" aria-label="查看折面展项"><img src="assets/fold.webp" alt="朱红色与拉丝铝交错折叠的金属雕塑" width="1448" height="1086" fetchpriority="high"></a>
+      <a class="slide" href="motion.html" aria-label="查看动势展项" hidden><span class="motion-plate" aria-hidden="true"><span class="graphic-sheet"><i></i></span><span class="graphic-sheet"><i></i></span><span class="graphic-sheet"><i></i></span></span></a>
+      <a class="slide" href="folio.html" aria-label="查看页间展项" hidden><img src="assets/folio.webp" width="1254" height="1254" alt="纸页展开的蓝色精装书，系着黄色书签"></a>
+    </div>
+    <div class="gallery-foot"><div class="specimen-name"><span class="counter" aria-hidden="true"><b id="current-number">01</b> / 03</span><a id="current-link" href="fold.html"><b id="current-name">折面</b><i id="current-en" lang="en">Fold Study</i></a></div>
+    <div class="gallery-controls" hidden><button type="button" id="previous" aria-label="上一件展项"><span class="chevron back" aria-hidden="true"></span></button><button type="button" id="next" aria-label="下一件展项"><span class="chevron" aria-hidden="true"></span></button></div><span id="slide-status" class="sr-only" aria-live="polite"></span></div>
+  </div>
+</section>
+<section id="exhibits" class="exhibits" aria-labelledby="index-title">
+<div class="index-heading"><h2 id="index-title">展项索引</h2><span lang="en">Exhibit Index</span></div>
+<div class="index-grid">
+<a class="index-entry" href="fold.html"><div class="index-thumb"><img src="assets/fold.webp" alt="" width="1448" height="1086" loading="lazy"></div><div class="entry-heading"><h3>折面</h3><span>视觉研究</span></div><p>放大一处转折，看色面、反光与纹理。</p></a>
+<a class="index-entry" href="motion.html"><div class="index-thumb"><span class="motion-plate" aria-hidden="true"><span class="graphic-sheet"><i></i></span><span class="graphic-sheet"><i></i></span><span class="graphic-sheet"><i></i></span></span></div><div class="entry-heading"><h3>动势</h3><span>动效实验</span></div><p>拨动时间轴，拆看展开、翻折与落印。</p></a>
+<a class="index-entry" href="folio.html"><div class="index-thumb"><img src="assets/folio.webp" width="1254" height="1254" alt="" loading="lazy"></div><div class="entry-heading"><h3>页间</h3><span>产品体验</span></div><p>打开阅读计时器，记录一段自己的时间。</p></a>
+</div></section></main>
+<footer class="site-footer shell"><span>形录 <i>Form Index</i></span><a href="#top" id="back-top">回到顶部</a></footer>
+</body></html>

@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#faf9f5">
+  <title>页间 Folio · 阅读计时器</title>
+  <link rel="icon" href="folio.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="folio.css">
+  <script src="folio.js" defer></script>
+</head>
+<body>
+  <header class="mast">
+    <div class="wrap mast-inner">
+      <a class="identity" href="#desk" aria-label="页间 Folio 阅读台">
+        <span class="book-mark" aria-hidden="true"><i></i><i></i><i></i></span>
+        <strong>页间</strong><span class="folio">Folio</span>
+      </a>
+      <nav aria-label="主导航"><a href="../folio.html">返回展项</a><a href="#history">阅读记录</a></nav>
+    </div>
+  </header>
+  <main class="wrap" id="desk">
+    <section class="spread" aria-labelledby="desk-title">
+      <div class="instrument">
+        <div class="title-row"><h1 id="desk-title">阅读计时</h1><span class="date" id="date"></span></div>
+        <div class="clock" id="clock" role="timer" aria-live="off">25:00</div>
+        <div class="scale" aria-hidden="true"><span class="scale-fill" id="progress"></span><i></i></div>
+        <div class="scale-labels"><span id="status" role="status">准备开始</span><span id="duration-caption">目标 25 分钟</span></div>
+        <div class="controls">
+          <fieldset id="presets"><legend>阅读时长</legend>
+            <div class="choices">
+              <button type="button" data-minutes="15" aria-pressed="false">15 分钟</button>
+              <button type="button" data-minutes="25" aria-pressed="true">25 分钟</button>
+              <button type="button" data-minutes="45" aria-pressed="false">45 分钟</button>
+            </div>
+          </fieldset>
+          <div class="actions"><button class="primary" id="toggle" type="button"><span id="toggle-icon" class="play" aria-hidden="true"></span><span id="toggle-label">开始阅读</span></button><button class="end" id="finish" type="button" hidden>结束并记录</button></div>
+        </div>
+      </div>
+      <figure class="art">
+        <div class="image-frame"><div class="art-window"><img src="assets/reading.webp" alt="蓝色精装书的纸页在光线下展开，一条黄色书签穿过书页。"><div class="turning-leaf" aria-hidden="true"><i></i></div></div><span class="record-slip" aria-hidden="true"><b>✓</b> 本次已记录</span></div>
+        <figcaption><span><i class="plate" aria-hidden="true"></i>书页习作</span><em>Paper study</em></figcaption>
+      </figure>
+    </section>
+    <section id="history" class="history" aria-labelledby="history-title">
+      <div class="history-heading"><h2 id="history-title">阅读记录</h2><span id="history-count">最近 0 次</span></div>
+      <div id="entries"></div>
+      <p id="storage-note" hidden>当前浏览器仅能在本次打开期间保留记录。</p>
+    </section>
+  </main>
+</body>
+</html>

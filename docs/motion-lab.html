@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#f6f5f1"><title>动势试验台 — 形录 Form Index</title>
+<link rel="icon" href="assets/mark.svg"><link rel="stylesheet" href="site.css"><link rel="stylesheet" href="lab.css">
+<script src="lab.js" defer></script>
+</head>
+<body>
+<header class="site-header shell"><a class="wordmark" href="index.html" aria-label="形录展厅首页"><img src="assets/mark.svg" width="33" height="34" alt=""><b>形录</b><span>Form Index</span></a><nav class="site-nav" aria-label="主导航"><a href="index.html">展厅首页</a><a href="index.html#exhibits">展项索引</a></nav></header>
+<main class="shell lab-main">
+<nav class="lab-path" aria-label="面包屑"><a href="index.html">展厅</a><span>/</span><a href="motion.html">动势</a><span>/</span><span aria-current="page">试验台</span></nav>
+<div class="lab-heading"><h1>动势试验台</h1><p lang="en">Motion Bench</p></div>
+<div class="bench">
+<section class="stage" aria-label="动效样本">
+  <div class="stage-line line-x" aria-hidden="true"></div><div class="stage-line line-y" aria-hidden="true"></div>
+  <div class="sheet-stack" aria-hidden="true"><div class="sheet ink"></div><div class="sheet silver"></div><div class="sheet red"></div></div>
+  <div class="stage-foot" aria-hidden="true"><span id="sample-name">展开 / Fan</span><span id="sample-frame">000%</span></div>
+</section>
+<section class="console" aria-label="动效控制">
+<fieldset><legend>选择动作</legend><div class="modes">
+<button type="button" data-mode="fan" aria-pressed="true">展开</button><button type="button" data-mode="fold" aria-pressed="false">翻折</button><button type="button" data-mode="stamp" aria-pressed="false">落印</button>
+</div></fieldset>
+<p id="movement-note"></p>
+<div class="transport"><label for="position">动作进度</label><output id="position-label" for="position">0%</output><input id="position" type="range" min="0" max="100" step="1" value="0"></div>
+<button class="play-motion" id="play-motion" type="button">播放动作</button>
+<p class="scrub-help" id="scrub-help">拖动进度条，查看动作的任意一帧。</p>
+</section>
+</div>
+</main><footer class="site-footer shell"><span>形录 <i>Form Index</i></span><a href="index.html#exhibits">返回展项索引</a></footer></body></html>
