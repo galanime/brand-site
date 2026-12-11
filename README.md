@@ -1,8 +1,8 @@
-# [![brand-site · 为网站设计视觉、动效与层级](media/brand-site-cover.png)](https://galanime.github.io/brand-site/)
+# [![brand-site · 让 AI 帮你把 UI 做得更好看。](media/brand-site-cover.png)](https://galanime.github.io/brand-site/)
 
 <p align="center">
-  <strong>给 Codex 一份简报，让它交付一个访客能逛、能点、能用的网站。</strong><br>
-  为作品集、产品展厅和交互工具设计页面，用真实素材和原创图像建立视觉风格。
+  <strong>让 AI 帮你把 UI 做得更好看。</strong><br>
+  功能已经写好，页面看起来还像初稿？把现有界面交给 Codex，让它从排版、配色、图片和动效入手，直接做一版给你看。
 </p>
 
 <p align="center">
@@ -18,7 +18,7 @@
 
 ## 先逛一件作品
 
-试试「页间」：点 **开始阅读**，封面上的黄色书签会伸长，倒计时只滚动变化的数字。暂停时书签收回；点 **结束并记录**，一枚印章落下，这次阅读进入历史记录。一张静物图、一种强调色和一套与操作对应的动作，就能给工具建立自己的风格。[打开页间](https://galanime.github.io/brand-site/folio/index.html)
+看一个没有品牌 IP 的例子。「页间」把钴蓝色的大号计时数字和蓝色书封排成左右跨页，手机上先显示计时按钮，照片排在下面。点 **开始阅读**，封面上的黄色书签会伸长，倒计时只滚动变化的数字。暂停时书签收回；点 **结束并记录**，一枚印章落下，这次阅读进入历史记录。[打开页间](https://galanime.github.io/brand-site/folio/index.html)
 
 「形录」把三种能力放进同一座七页展厅。首页选作品，内页看设计，再往下一层就能亲手试。
 
@@ -41,16 +41,14 @@ git clone https://github.com/galanime/brand-site.git "$HOME/.agents/skills/brand
 
 在 Codex 提示词中输入 `$brand-site` 即可调用。如果技能列表尚未刷新，重启 Codex 后再查看。[Codex 技能文档](https://developers.openai.com/codex/skills/)
 
-## 做你的第一个站
+## 先拿一页来改
 
-把目标访客、手上有什么素材、希望访客完成的动作告诉 Codex。这段可以直接改：
+打开已有前端项目，告诉它你想改哪一页。你可以这样说：
 
 ```text
-$brand-site 给我的手工灯具做一个作品站，照片和名称都在 materials/。
-让访客先按系列浏览，再点进一盏灯，放大看灯罩的材质。
-首页可以生成一张原创场景图，单品页用我的实拍照片。
-翻页要有翻纸质图录的手感。请在桌面和手机宽度下走完这条路线，
-最后交付一个双击就能打开的网站。
+$brand-site 帮我把这个阅读计时页面做得好看一点。现在数字、按钮和记录挤在一起，看起来很简陋。
+保留计时功能。配色和排版你来定，合适的话生成一张图放进去。
+改完给我看看电脑和手机上的效果。
 ```
 
 ### 一次多页项目如何分工
